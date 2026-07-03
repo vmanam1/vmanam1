@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Vishal Manam.</h1>
+<h1 align="center">Hi, I'm Vishal.</h1>
 
 <p align="center">
   Software engineer working at the intersection of applied AI, data systems, and backend engineering.
@@ -6,8 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vishal-manam/">LinkedIn</a> ·
-  <a href="mailto:vmanam1@asu.edu">Email</a> ·
-  <a href="https://django-blog-bqma.onrender.com/">Live project</a>
+  <a href="mailto:vmanam1@asu.edu">Email</a>
 </p>
 
 ---
